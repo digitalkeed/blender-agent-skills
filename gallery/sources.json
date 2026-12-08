@@ -1,0 +1,66 @@
+[
+  {
+    "project": "episode-zero",
+    "file": "gallery/episode-zero/silver.jpg",
+    "source": "https://www.leartraka.com/episode-zero/silver.jpg",
+    "bytes": 39112,
+    "sha256": "8cb7f5e198d0aec24b8cba7cfe7ba22038498de6db184f59b4c537e6af0a55f0",
+    "provenance": "Published portfolio artwork; not a benchmark of this skill package."
+  },
+  {
+    "project": "episode-zero",
+    "file": "gallery/episode-zero/gjeneza.jpg",
+    "source": "https://www.leartraka.com/episode-zero/gjeneza.jpg",
+    "bytes": 145010,
+    "sha256": "c790c5d659fa1d189411b61e9855432374c2fc5a55d21a905e6f5023adf92f9c",
+    "provenance": "Published portfolio artwork; not a benchmark of this skill package."
+  },
+  {
+    "project": "episode-zero",
+    "file": "gallery/episode-zero/cards.jpg",
+    "source": "https://www.leartraka.com/episode-zero/cards.jpg",
+    "bytes": 86686,
+    "sha256": "67d4023114dec586ba984ff6cf3af105d5ae0ac488fec3b499da545a2a3a2c3c",
+    "provenance": "Published portfolio artwork; not a benchmark of this skill package."
+  },
+  {
+    "project": "episode-zero",
+    "file": "gallery/episode-zero/studio-type.jpg",
+    "source": "https://www.leartraka.com/episode-zero/studio-type.jpg",
+    "bytes": 82647,
+    "sha256": "0ab6af3a88ab4f33f5152c8bf87fc6c3fb47a576588ad9290485816021da08ef",
+    "provenance": "Published portfolio artwork; not a benchmark of this skill package."
+  },
+  {
+    "project": "rexhep-rexhepi",
+    "file": "gallery/rexhep-rexhepi/dial.webp",
+    "source": "https://www.leartraka.com/rexhep-rexhepi/dial.webp",
+    "bytes": 106788,
+    "sha256": "581169ab7bc8aa9e3290910c2d4be651909d0aec18c1b991036e0f1b192ee8c1",
+    "provenance": "Published portfolio artwork; not a benchmark of this skill package."
+  },
+  {
+    "project": "rexhep-rexhepi",
+    "file": "gallery/rexhep-rexhepi/crown.webp",
+    "source": "https://www.leartraka.com/rexhep-rexhepi/crown.webp",
+    "bytes": 29360,
+    "sha256": "1dcad0b3c12d5fb20f5511d7553da11af0a55fae3f0bd37e24ac512dd1b48aa5",
+    "provenance": "Published portfolio artwork; not a benchmark of this skill package."
+  },
+  {
+    "project": "rexhep-rexhepi",
+    "file": "gallery/rexhep-rexhepi/pushers.webp",
+    "source": "https://www.leartraka.com/rexhep-rexhepi/pushers.webp",
+    "bytes": 58990,
+    "sha256": "06065eca7122763db2eafe7fa0f4105dce9a2c9637b671785445c35985828239",
+    "provenance": "Published portfolio artwork; not a benchmark of this skill package."
+  },
+  {
+    "project": "rexhep-rexhepi",
+    "file": "gallery/rexhep-rexhepi/silhouette.webp",
+    "source": "https://www.leartraka.com/rexhep-rexhepi/silhouette.webp",
+    "bytes": 25312,
+    "sha256": "b6c3852f8db6a6ae13f18e5a68793a75bc24766b5cbffa6ba9afacaf7ca5beec",
+    "provenance": "Published portfolio artwork; not a benchmark of this skill package."
+  }
+]
