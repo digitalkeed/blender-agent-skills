@@ -4,7 +4,15 @@
 
 Eight modular skills for art direction, modeling, materials, lighting, composition, rendering, critique and export. Start with the art director for a complete scene, or call a specialist to improve an existing one.
 
-[Install](#install) · [Use](#use) · [Gallery](#gallery) · [Independent test](#independent-test) · [Validation](VALIDATION.md)
+[Preview](#skills-in-action) · [Install](#install) · [Use](#use) · [Gallery](#gallery) · [Independent test](#independent-test) · [Validation](VALIDATION.md)
+
+## Skills in action
+
+[![Animated Blender workflow preview: moving watch components, card composition, an icon model, Python scripting and finished renders](gallery/preview/preview.gif)](https://github.com/digitalkeed/blender-agent-skills/blob/main/gallery/preview/preview.mp4)
+
+**[Watch or download the full 1200 × 1200 MP4](https://github.com/digitalkeed/blender-agent-skills/raw/refs/heads/main/gallery/preview/preview.mp4)** · [Still cover](gallery/preview/cover.png)
+
+An eight-second animated overview of modeling, composition, Python scripting and rendering, using Episode Zero and Rexhep Rexhepi project assets. The viewport-style panels and script highlight are an authored demonstration, not a live agent session recording. The finished artworks predate the skills evaluation; see the [independent test](#independent-test) for evaluation results.
 
 ## Gallery
 
