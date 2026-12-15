@@ -4,6 +4,8 @@
 
 Eight modular skills for art direction, modeling, materials, lighting, composition, rendering, critique and export. Start with the art director for a complete scene, or call a specialist to improve an existing one.
 
+**Compatibility:** The full scene workflow was tested in Codex. For Claude Code, the installer’s project layout was verified; skill discovery and the full scene workflow have not been tested in Claude Code. See [validation details](VALIDATION.md).
+
 [Preview](#skills-in-action) · [Install](#install) · [Use](#use) · [Gallery](#gallery) · [Independent test](#independent-test) · [Validation](VALIDATION.md)
 
 ## Skills in action
@@ -62,7 +64,7 @@ The art director loads specialist guidance as needed. A lighting edit should not
 - [Blender](https://www.blender.org/download/) installed locally, with terminal access or an available Blender connector.
 - Python 3.9+ for the installer. It uses only the standard library.
 
-The render workflow was tested with **Blender 5.2.3 LTS, Cycles CPU and AgX**. The skill files use a portable `SKILL.md` structure; the independent agent trial ran in Codex. Claude Code installation follows its documented skill layout, but the full rendering workflow has not been independently tested in Claude Code.
+The local render checks used **Blender 5.2.3 LTS, Cycles CPU and AgX**. The skill files use a portable `SKILL.md` structure.
 
 The installer performs no downloads, modifies no agent settings and makes no paid calls. Assistant subscriptions or model API usage are separate from this repository; the bundled render scripts run locally.
 
@@ -83,7 +85,7 @@ python3 install.py --agent codex --scope user
 
 This installs the eight skills into `~/.agents/skills/`.
 
-### Claude Code
+### Claude Code (installer checked; workflow unverified)
 
 ```sh
 python3 install.py --agent claude --scope user
@@ -115,7 +117,7 @@ speaker. Warm ivory body, charcoal grille, one copper dial, soft side
 lighting. Deliver an editable .blend and a PNG. Use local resources only.
 ```
 
-In Claude Code:
+To try the unverified workflow in Claude Code:
 
 ```text
 /3d-art-director Create a composed product scene from this brief. Use local
